@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UHF-8">
+    <title>To dO</title>
+    <style>
+        html, body {
+            margin: 0px;
+            padding: 1px;
+        }
+        h3 {
+            margin: 0px;
+            padding: 1rem;
+            max-width: 100%;
+            background-color: blueviolet;
+            color: white;
+        }
+        .todo {
+            max-width: 100%;
+            padding: 2rem;
+            background-color: beige;
+        }
+        input, label, textarea {
+            width: 15rem;
+        }
+        input[type="submit"] {
+            border-radius: 2rem;
+        }
+        :is(.radio, .checkbox) input {
+            width: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <h3>To Do</h3>
+    <div class="todo">
+    <form action="#">
+        <label>할 일:</label><br/>
+        <input type="text" name="title"/><br/>
+    <br/>
+        <label>언 제:</label><br/>
+        <input type="week" name="day"/><br/>
+    <br/>
+        <label>컬러:</label><br/>
+        <input type="color" name="display"/><br/>
+    <br/>
+        <label>종류:</label><br/>
+        <input type="text" list="category" name="kind"/><br/>
+        <datalist id="category">
+            <option value="가족 행사"/>
+            <option value="가족 구성원 관련"/>
+            <option value="친구"/>
+            <option value="학교 행사"/>
+            <option value="수업 관련"/>
+    </datalist> <br/>
+    
+    <label>중요도:</label><br/>
+    <div class="radio importance">
+        <div>
+            <input type="radio" name="importance" value="veryhigh">
+            <label for="veryhigh">매우 중요</label>
+        </div>
+        <div>
+            <input type="radio" name="impotance" value="high">
+            <label for="high">중요</label>
+        </div>
+        <div>
+            <input type="radio" name="importance" value="normal">
+            <label for="normal">보통</label>
+        </div>
+        <div>
+            <input type="radio" name="impotance" value="low">
+            <label for="low">낮음</label>
+        </div>
+    </div><br/>
+
+        <label>알람:</label><br/>
+        <div class="checkbox alarm">
+            <input type="checkbox" name="alarm" value="month">
+            <label for="month">한 달 전</label>
+        </div>
+        <div class="checkbox alarm">
+            <input type="checkbox" name="alarm" value="week">
+            <label for="week">일주일전</label>
+        </div>
+        <div class="checkbox alarm">
+            <input type="checkbox" name="alarm" value="day">
+            <label for="day">하루전</label>
+        </div>
+        <div class="checkbox alarm">
+            <input type="checkbox" name="alarm" value="hour">
+            <label for="hour">한 시간 전</label>
+        </div>
+    <br/>
+    <br/>
+        <label>메모:</label><br/>
+        <textarea name="memo" rows="10"></textarea><br/>
+        <label>패스워드:</label><br/>
+        <input type="password" name="pwd"><br/>
+        <br/>
+        <br/>
+        <input type="submit" value="제출">
+    </form>
+    </div>
+</body>
+</html>
+</html>
